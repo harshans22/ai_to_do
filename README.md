@@ -1,6 +1,117 @@
-# Getting Started with Create React App
+# TaskMaster - AI-Powered To-Do List Application
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, feature-rich React to-do list application with AI-powered task management, gamification, and beautiful animations.
+
+## 🚀 Features
+
+### Core Features
+- ✅ **Complete Task Management**: Add, edit, delete, and mark tasks as completed
+- 📅 **Due Dates & Priorities**: Set due dates and priority levels (High, Medium, Low)
+- 🔍 **Advanced Search & Filtering**: Filter by status, priority, category, and due date
+- 🏷️ **Categories & Tags**: Organize tasks with customizable categories and tags
+- 📝 **Subtasks Support**: Break down complex tasks into smaller subtasks
+
+### Advanced Features
+- 🤖 **AI-Powered Assistance**: 
+  - Automatic task prioritization
+  - Smart due date suggestions
+  - Category recommendations
+  - Subtask generation
+- 🏆 **Gamification System**:
+  - XP points for completing tasks
+  - Level progression
+  - Achievement badges
+  - Completion streaks
+- 📊 **Analytics Dashboard**:
+  - Daily completion tracking
+  - Category performance analysis
+  - Productivity insights
+  - Progress visualization
+
+### User Experience
+- 🎨 **Modern UI with Tailwind CSS**: Clean, responsive design
+- 🌙 **Dark Mode Support**: Toggle between light and dark themes
+- ✨ **Smooth Animations**: Framer Motion animations for better UX
+- 🎯 **Drag & Drop**: Reorder tasks with react-beautiful-dnd
+- 🔔 **Browser Notifications**: Task reminders and completion alerts
+- 💾 **Local Storage**: Persistent data storage
+
+## 🛠️ Tech Stack
+
+- **Frontend**: React 19 with TypeScript
+- **State Management**: Redux Toolkit
+- **Styling**: Tailwind CSS
+- **Animations**: Framer Motion
+- **Date Handling**: date-fns, react-datepicker
+- **Drag & Drop**: react-beautiful-dnd
+- **Icons**: Lucide React
+- **Build Tool**: Create React App
+
+## 📦 Installation
+
+1. **Install dependencies**
+   ```bash
+   npm install --legacy-peer-deps
+   ```
+
+2. **Start the development server**
+   ```bash
+   npm start
+   ```
+
+3. **Open your browser**
+   Navigate to `http://localhost:3000`
+
+## 🎯 Key Features
+
+### TaskModal
+- **AI Integration**: Get smart suggestions for categories, due dates, and subtasks
+- **Rich Form**: Support for priorities, categories, tags, and subtasks
+- **Validation**: Input validation with helpful error messages
+
+### Dashboard
+- **Overview**: Quick stats and progress indicators
+- **Recent Tasks**: Latest tasks with completion status
+- **Upcoming Deadlines**: Tasks approaching due dates
+- **Quick Actions**: Fast access to common operations
+
+### Analytics
+- **Daily Activity**: 7-day completion history
+- **Category Analysis**: Performance by category
+- **Priority Distribution**: Task breakdown by priority
+- **Productivity Metrics**: XP, streaks, and level progress
+
+### Gamification System
+- **XP System**: Earn points based on task priority and complexity
+- **Levels**: Progress through levels (100 XP per level)
+- **Badges**: Unlock achievements for various milestones
+- **Streaks**: Track consecutive days of task completion
+
+## 🤖 AI Features
+
+The application includes mock AI services that simulate intelligent task management:
+
+### Smart Suggestions
+- **Category Detection**: Analyzes task titles to suggest appropriate categories
+- **Due Date Recommendations**: Suggests realistic deadlines based on priority
+- **Subtask Generation**: Breaks down complex tasks into manageable steps
+
+### Task Prioritization
+- **Priority Scoring**: Considers due dates, priorities, and completion status
+- **Smart Sorting**: Automatically reorder tasks by importance
+- **Urgency Detection**: Highlights overdue and approaching deadlines
+
+## 🎨 Theming & Customization
+
+### Dark Mode
+- **System Preference**: Respects user's system theme preference
+- **Manual Toggle**: Easy switching between light and dark modes
+- **Persistent**: Theme choice saved in localStorage
+
+### Categories
+- **Customizable**: Add, edit, and delete categories
+- **Visual**: Each category has an icon and color
+- **Default Set**: Comes with Work, Personal, Shopping, Health, and Learning categories
 
 ## Available Scripts
 

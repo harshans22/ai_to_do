@@ -1,0 +1,1 @@
+﻿import React from "react"; interface TasksViewProps { onAddTask: () => void; } const TasksView: React.FC<TasksViewProps> = ({ onAddTask }) => <div className="p-6"><h1>Tasks</h1><button onClick={onAddTask}>Add Task</button></div>; export default TasksView;
